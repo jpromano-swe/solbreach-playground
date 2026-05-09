@@ -1,0 +1,17 @@
+[toolchain]
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+vault = "aVf7hEpHmn7L5ZPBhtu13apZREM7VdwFKzSJ9yNovf2"
+mercenary = "EYUQDYesXVQon3tfQavDu5gErk4oGnNmVXnQHDnCHzzv"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "echo \"This repo is for player-side scripts, not contract tests.\""
+

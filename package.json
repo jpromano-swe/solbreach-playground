@@ -1,0 +1,24 @@
+{
+  "name": "solbreach-playground",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone player workspace for SolBreach",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "level0": "tsx levels/00-hello-solbreach/exploit.template.ts",
+    "level1": "tsx levels/01-illusionist/exploit.template.ts",
+    "level2": "tsx levels/02-identity-thief/exploit.template.ts",
+    "level3": "tsx levels/03-trojan-horse/exploit.template.ts"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
+
